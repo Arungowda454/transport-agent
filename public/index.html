@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Route Agent - Bengaluru</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <div class="bg-circles">
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+        </div>
+        <div class="welcome-content">
+            <div class="bus-icon-wrapper">
+                <i class="fa-solid fa-bus-simple"></i>
+            </div>
+            <h1>Route Agent</h1>
+            <p>Your Intelligent Transit Companion</p>
+            <button class="start-btn" onclick="enterApp()">Get Started</button>
+        </div>
+    </div>
+
+    <div id="login-screen" style="display: none; opacity: 0;">
+        <div class="login-wrapper">
+            <h1 id="auth-title">Sign In</h1>
+            <div class="input-container">
+                <label>Email</label>
+                <div class="input-box">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Enter your Email" required>
+                </div>
+            </div>
+            <div class="input-container">
+                <label>Password</label>
+                <div class="input-box">
+                    <i class="fa-solid fa-key"></i>
+                    <input type="password" id="password" placeholder="******" required>
+                </div>
+            </div>
+            <div class="login-options">
+                <label><input type="checkbox"> Remember me</label>
+                <a href="#" id="forgot-link">Forgot Password?</a>
+            </div>
+            <button class="login-main-btn" id="auth-submit" onclick="handleLogin()">LOGIN</button>
+            <div class="divider">- OR -</div>
+            <p class="social-label">Sign in with</p>
+            <div class="social-icons">
+                <div class="icon-circle"><i class="fa-brands fa-facebook-f"></i></div>
+            </div>
+            <p class="footer-text" id="toggle-text">Don't have an Account? <span class="sign-up" onclick="toggleAuth()">Sign up</span></p>
+        </div>
+    </div>
+
+    <div id="main-app" style="display: none; opacity: 0;">
+        <div class="container">
+            <div class="sidebar">
+                <h2>Find Route</h2>
+                <div class="input-group">
+                    <input type="text" id="origin" placeholder="Starting Point" required>
+                    <input type="text" id="destination" placeholder="Destination" required>
+                </div>
+                <button class="find-btn" onclick="findRoutes()">Find Best Route</button>
+                <div id="results"></div>
+            </div>
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script></script></script>
+    <script src="script.js"></script>
+</body>
+</html>
